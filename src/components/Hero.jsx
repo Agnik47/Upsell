@@ -36,7 +36,7 @@ const Hero = () => {
               ref={videoRef}
               controls
               className="w-full h-auto max-h-[80vh]"
-              poster={assets.ThumbNail || "/default-thumbnail.jpg"}
+              poster={assets.ThumbNail}
             >
               <source src={assets.HeroVdo || "/demo-video.mp4"} type="video/mp4" />
               Your browser does not support the video tag.
